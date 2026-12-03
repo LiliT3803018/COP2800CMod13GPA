@@ -1,6 +1,6 @@
 // PalmerPenguins.java
-// D. Singletary
-// 3/14/25
+// Liliana Torres
+// Wednesday, December 2nd, 2026
 // Palmer Penguins application
 
 package edu.fscj.cop2800c.penguin;
@@ -18,9 +18,6 @@ public class PalmerPenguins {
     
         // Read CSV data
         numPenguins = analyzer.readPenguins();
-        
-        // SHORT-CIRCUIT -- exit to isolate DB unit test
-        System.exit(0);
         
         // Check if any penguins were read, exit if none
         if (numPenguins == 0) {
